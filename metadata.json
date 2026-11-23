@@ -1,0 +1,6 @@
+{
+  "name": "FluidmotionTV Master Index & Project Navigator",
+  "description": "Cataloging and synthesizing historical project assets across Audio, Video, Architecture, and Technical Frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
